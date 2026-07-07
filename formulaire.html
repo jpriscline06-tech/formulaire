@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire emi's shop magazin</title>
+    <link rel="stylesheet" href="formulaire.css">
+</head>
+<body>
+<div class="container">
+  <h1 class="form">formulaire</h1>
+  <h2 class="sr-only">Formulaire client destiné aux clients d'Emi's Shop pour la collecte de leurs informations</h2>
+
+  <p>Emi's shop</p>
+  <p>Fiche d'informations client</p>
+  
+ 
+  <div>
+    <label>Nom</label>
+      <input type="text" placeholder="KPOBIE" style="width: 100%; box-sizing: border-box;" />
+  </div>
+  <div>
+    <label>Prénom</label>
+      <input type="text" placeholder="Josey" style="width: 100%; box-sizing: border-box;" />
+  </div>
+
+  <div">
+    <label>Téléphone</label>
+    <input type="tel" placeholder="+228 90 00 00 00" style=" box-sizing: border-box;" />
+  </div>
+
+  <div">
+    <label>Adresse e-mail</label>
+    <input type="email" placeholder="client@exemple.com" style="width: 100%; box-sizing: border-box;" />
+  </div>
+
+  <div style="margin-bottom: 12px;">
+    <label">Adresse de livraison</label>
+    <input type="text" placeholder="Quartier, rue, ville" style="width: 100%; box-sizing: border-box;" />
+  </div>
+
+  <div>
+    <label">Ville</label>
+    <input type="text" placeholder="Lomé" style="width: 100%; box-sizing: border-box;" />
+  </div>
+  
+    <div>
+      <label>Pays</label>
+      <input type="text" value="Togo" style="width: 100%; box-sizing: border-box;" />
+    </div>
+
+  <div style="margin-bottom: 12px;">
+    <label style="font-size: 13px; color: var(--text-secondary); display: block; margin-bottom: 4px;">Type de client</label>
+    <select style="width: 100%; box-sizing: border-box;">
+      <option>Particulier</option>
+      <option>Professionnel / revendeur</option>
+    </select>
+  </div>
+
+  <div style="margin-bottom: 12px;">
+    <label style="font-size: 13px; color: var(--text-secondary); display: block; margin-bottom: 4px;">Mode de paiement préféré</label>
+    <select style="width: 100%; box-sizing: border-box;">
+      <option>Espèces à la livraison</option>
+      <option>Mobile money (T-money / Flooz)</option>
+      <option>Virement bancaire</option>
+    </select>
+  </div>
+
+  <div style="margin-bottom: 16px;">
+    <label style="font-size: 13px; color: var(--text-secondary); display: block; margin-bottom: 4px;">Commentaires ou besoins spécifiques</label>
+    <textarea rows="3" placeholder="Précisions sur la commande, préférences, etc." style="width: 100%; box-sizing: border-box; resize: vertical;"></textarea>
+  </div>
+
+  <button style="width: 100%; font-weight: 500;">
+    <i class="ti ti-check" style="font-size: 16px; vertical-align: -2px; margin-right: 6px;" aria-hidden="true"></i>
+    Enregistrer le client
+  </button>
+</div>
+
+</body>
+</html>
