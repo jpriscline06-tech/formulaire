@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire emi's shop magazin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1 class="form-title">formulaire</h1>
+  <h2 class="sr-only">Formulaire client destiné aux clients d'Emi's Shop pour la collecte de leurs informations</h2>
+
+  <div class="form-head">
+    <p class="shop-name">Emi's shop</p>
+    <p class="form-subtitle">Fiche d'informations client</p>
+  </div>
+
+  <form class="form" action="#" method="post">
+    <div class="field">
+      <label for="nom">Nom</label>
+      <input id="nom" name="nom" type="text" placeholder="KPOBIE" />
+    </div>
+
+    <div class="field">
+      <label for="prenom">Prénom</label>
+      <input id="prenom" name="prenom" type="text" placeholder="Josey" />
+    </div>
+
+    <div class="field">
+      <label for="telephone">Téléphone</label>
+      <input id="telephone" name="telephone" type="tel" placeholder="+228 90 00 00 00" />
+    </div>
+
+    <div class="field">
+      <label for="email">Adresse e-mail</label>
+      <input id="email" name="email" type="email" placeholder="client@exemple.com" />
+    </div>
+
+    <div class="field">
+      <label for="adresse">Adresse de livraison</label>
+      <input id="adresse" name="adresse" type="text" placeholder="Quartier, rue, ville" />
+    </div>
+
+    <div class="grid-2">
+      <div class="field">
+        <label for="ville">Ville</label>
+        <input id="ville" name="ville" type="text" placeholder="Lomé" />
+      </div>
+
+      <div class="field">
+        <label for="pays">Pays</label>
+        <input id="pays" name="pays" type="text" value="Togo" />
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="type-client">Type de client</label>
+      <select id="type-client" name="type-client">
+        <option>Particulier</option>
+        <option>Professionnel / revendeur</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="paiement">Mode de paiement préféré</label>
+      <select id="paiement" name="paiement">
+        <option>Espèces à la livraison</option>
+        <option>Mobile money (T-money / Flooz)</option>
+        <option>Virement bancaire</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="commentaires">Commentaires ou besoins spécifiques</label>
+      <textarea id="commentaires" name="commentaires" rows="3" placeholder="Précisions sur la commande, préférences, etc."></textarea>
+    </div>
+
+    <button class="submit-btn" type="submit">
+      <span class="btn-icon" aria-hidden="true">✓</span>
+      Enregistrer le client
+    </button>
+  </form>
+</div>
+
+</body>
+</html>
